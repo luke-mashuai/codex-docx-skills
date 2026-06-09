@@ -1,4 +1,4 @@
-# codex-new-skills
+# codex-docx-skills
 
 This repository contains Codex skill projects.
 
